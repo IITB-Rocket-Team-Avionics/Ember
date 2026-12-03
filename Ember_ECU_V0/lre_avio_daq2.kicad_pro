@@ -74,6 +74,16 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.3
+        },
+        {
+          "gap": 0.28,
+          "via_gap": 0.25,
+          "width": 0.2
         }
       ],
       "drc_exclusions": [],
@@ -158,7 +168,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.154,
         "min_via_annular_width": 0.15,
         "min_via_diameter": 0.6,
@@ -210,7 +220,14 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.3,
+        0.5,
+        0.8,
+        1.0,
+        1.5,
+        2.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -242,6 +259,18 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.5
         }
       ],
       "zones_allow_external_fillets": false
@@ -527,11 +556,64 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.3,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.28,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CAN_120R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
         "diff_pair_gap": 0.1,
+        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.3,
-        "microvia_diameter": 0.4,
-        "microvia_drill": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HighCurrent",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.1,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -549,8 +631,72 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": ""
+        "netclass": "power",
+        "pattern": "/5v"
+      },
+      {
+        "netclass": "power",
+        "pattern": "/3v3"
+      },
+      {
+        "netclass": "power",
+        "pattern": "Net-(D1-A)"
+      },
+      {
+        "netclass": "power",
+        "pattern": "Net-(D2-K)"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "/V_BATT"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "/7v4"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "/7v4_DOUT"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "Net-(J13-Pad2)"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "Net-(Q1-D_3)"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "Net-(Q2-D_3)"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "Net-(Q3-D_3)"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "/USB_D+"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "/USB_D-"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "/USB_DP"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "/USB_DN"
+      },
+      {
+        "netclass": "CAN_120R",
+        "pattern": "/CAN_P"
+      },
+      {
+        "netclass": "CAN_120R",
+        "pattern": "/CAN_N"
       }
     ]
   },
