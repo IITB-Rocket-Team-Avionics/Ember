@@ -1,1 +1,70 @@
+# ---------------------------------------------------------------
+# Ember repo .gitignore
+# Keeps design sources, ignores caches, backups, locks and build output.
+# After editing this file, run ./git-cleanup.ps1 to untrack anything
+# that is already committed but now ignored.
+# ---------------------------------------------------------------
+
+# Editor history (VS Code Local History extension)
 **/.history/
+
+# ---------------- KiCad ----------------
+# Lock files (exist only while a project is open)
+*.lck
+~*.lck
+# Automatic backups and autosaves
+*-backups/
+_restore_backup_*/
+_autosave-*
+~_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.bak
+*.backup
+*-backup
+# Footprint info cache (regenerated automatically)
+fp-info-cache
+# Per-user view state (hidden nets, layer visibility, zone display...)
+*.kicad_prl
+# Specctra / Freerouting intermediates
+*.dsn
+*.ses
+*.rules
+# DRC / ERC reports
+*_drc_violations.json
+*-drc.rpt
+*-erc.rpt
+# Backups made by the KiCad MCP server
+.mcp-backups/
+
+# ---------------- Eagle ----------------
+# Eagle numbered backups (.b#1, .s#2, .l#3 ...)
+*.[bsl]#[0-9]
+*.[bsl]#[0-9][0-9]
+
+# ---------------- STM32CubeIDE / Eclipse ----------------
+# Workspace metadata (per machine)
+.metadata/
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# ---------------- Python ----------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------------- OS / misc ----------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

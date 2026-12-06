@@ -43,17 +43,17 @@
           "height": 1.27,
           "width": 1.27
         },
-        "silk_line_width": 0.1,
+        "silk_line_width": 0.15,
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
-        "silk_text_thickness": 0.1,
+        "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 2.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -76,14 +76,14 @@
           "width": 0.0
         },
         {
-          "gap": 0.15,
-          "via_gap": 0.25,
-          "width": 0.3
-        },
-        {
           "gap": 0.28,
           "via_gap": 0.25,
           "width": 0.2
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.3
         }
       ],
       "drc_exclusions": [],
@@ -156,22 +156,22 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.154,
-        "min_connection": 0.15,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.1,
+        "min_connection": 0.1,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.3,
-        "min_hole_to_hole": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.154,
-        "min_via_annular_width": 0.15,
-        "min_via_diameter": 0.6,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -259,6 +259,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.25
         },
         {
           "diameter": 0.6,
@@ -558,7 +562,6 @@
       {
         "clearance": 0.2,
         "diff_pair_gap": 0.28,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -575,7 +578,6 @@
       {
         "clearance": 0.2,
         "diff_pair_gap": 0.1,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.3,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -590,10 +592,9 @@
         "via_drill": 0.5
       },
       {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.15,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.3,
+        "clearance": 0.212235,
+        "diff_pair_gap": 0.212235,
+        "diff_pair_width": 0.3541,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -601,7 +602,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.3,
+        "track_width": 0.3541,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -609,7 +610,6 @@
       {
         "clearance": 0.2,
         "diff_pair_gap": 0.1,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.3,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -640,7 +640,7 @@
       },
       {
         "netclass": "power",
-        "pattern": "Net-(D1-A)"
+        "pattern": "/VBUS"
       },
       {
         "netclass": "power",
@@ -684,11 +684,11 @@
       },
       {
         "netclass": "USB_90R",
-        "pattern": "/USB_DP"
+        "pattern": "/USB_MCU_D+"
       },
       {
         "netclass": "USB_90R",
-        "pattern": "/USB_DN"
+        "pattern": "/USB_MCU_D-"
       },
       {
         "netclass": "CAN_120R",
@@ -1008,7 +1008,7 @@
         "uuid": "436fb53c-203e-4b5d-ad3f-3d57776654d6"
       }
     ],
-    "used_designators": "U1,U4-6,U10-18,C1-7,C29-81,D1-2,D4-5,#PWR1-5,#PWR8,#PWR11,#PWR14-22,#PWR28,#PWR31-88,J1-24,R1-2,R6-10,R17-33,R35-45,SW1-2,Q1-5,TP1-3,Y1,LS1",
+    "used_designators": "U1,U3-6,U10-18,C1-7,C29-81,D1-2,D4-8,#PWR1-5,#PWR8,#PWR11,#PWR14-22,#PWR28,#PWR31-88,#PWR100,#PWR102-103,J1-24,R1-2,R5-10,R17-33,R35-45,R54-56,SW1-2,Q1-5,TP1-3,Y1,LS1",
     "variants": []
   },
   "sheets": [
