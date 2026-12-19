@@ -68,3 +68,8 @@ venv/
 Thumbs.db
 desktop.ini
 *.tmp
+
+# PRDs
+/PDMU/*.md
+
+/Ember_ECU_V0/JLC_upload/

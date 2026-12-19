@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SMBJ15A-HE3_52
+D Surface Mount TRANSZORB Transient Voltage Suppressors, Uni-directional
+K
+F http://www.vishay.com/docs/88392/smbj.pdf
+$ENDCMP
+#
+#End Doc Library

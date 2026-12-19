@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SS10P4-M3_87A
+D Schottky Diodes & Rectifiers 10 Amp 40 Volt
+K
+F https://www.vishay.com/docs/88983/ss10p4.pdf
+$ENDCMP
+#
+#End Doc Library
